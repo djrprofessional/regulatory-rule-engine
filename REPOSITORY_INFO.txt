@@ -1,0 +1,2 @@
+Repository Name: regulatory-rule-engine
+Description: FastAPI-based compliance engine that evaluates structured records against machine-readable rules and returns flags plus explanations.

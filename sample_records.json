@@ -1,0 +1,26 @@
+[
+  {
+    "entity_name": "Atlas Ventures",
+    "ownership_percentage": 30,
+    "country": "US",
+    "beneficial_owner_verified": false,
+    "sanctions_screening_status": "clear",
+    "annual_revenue": 250000
+  },
+  {
+    "entity_name": "North Shore Holdings",
+    "ownership_percentage": 10,
+    "country": "US",
+    "beneficial_owner_verified": true,
+    "sanctions_screening_status": "review",
+    "annual_revenue": 780000
+  },
+  {
+    "entity_name": "Bluebird Advisory",
+    "ownership_percentage": 5,
+    "country": "US",
+    "beneficial_owner_verified": true,
+    "sanctions_screening_status": "clear",
+    "annual_revenue": 120000
+  }
+]

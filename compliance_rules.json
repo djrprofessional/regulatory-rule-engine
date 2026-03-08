@@ -1,0 +1,26 @@
+[
+  {
+    "rule_name": "ownership_threshold",
+    "field": "ownership_percentage",
+    "operator": ">",
+    "value": 25,
+    "severity": "medium",
+    "message": "Enhanced review is required when ownership exceeds 25%."
+  },
+  {
+    "rule_name": "beneficial_owner_missing",
+    "field": "beneficial_owner_verified",
+    "operator": "==",
+    "value": false,
+    "severity": "high",
+    "message": "Beneficial owner verification is incomplete."
+  },
+  {
+    "rule_name": "screening_not_clear",
+    "field": "sanctions_screening_status",
+    "operator": "!=",
+    "value": "clear",
+    "severity": "high",
+    "message": "Sanctions screening result requires follow-up."
+  }
+]
